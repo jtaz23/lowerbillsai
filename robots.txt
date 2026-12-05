@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lowerbillsai.com/sitemap.xml
