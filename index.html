@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lower Bills AI</title>
-<meta name="description" content="Lower your solar, internet, cell phone and home security bills. 1 Gig fiber from $50/mo, unlimited cell plans from $19.99/mo. Call (833) 342-3750.">
+<meta name="description" content="Free home security system with monitoring from $7.99/mo, insurance discounts up to 18%, and lower solar, internet and cell phone bills. 1 Gig fiber from $50/mo, unlimited cell plans from $19.99/mo. Call (833) 342-3750.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -72,7 +72,7 @@ h2{font-size:clamp(28px,4vw,42px);font-weight:800}h3{font-size:21px;font-weight:
       <a class="btn ghost" href="#bundles">See the 3 bundles</a>
       <a class="btn ghost" href="#freedom">How savings become freedom</a>
     </div>
-    <ul class="chips"><li>1 Gig fiber $50/mo</li><li>Unlimited cell from $19.99/mo</li><li>Solar + battery</li><li>Free government programs</li></ul>
+    <ul class="chips"><li>1 Gig fiber $50/mo</li><li>Unlimited cell from $19.99/mo</li><li>Solar + battery</li><li>Free government programs</li><li>Free security system</li><li>Insurance discounts up to 18%</li></ul>
   </div>
   <svg class="scene" viewBox="0 0 640 440" role="img" aria-label="Illustration of a family in front of a home with solar panels at sunset">
     <defs>
@@ -113,10 +113,10 @@ details ul{padding-left:18px;margin:6px 0 10px}details li{margin:4px 0}
 .partner{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.partner span{border:1px solid var(--line);border-radius:6px;padding:3px 9px;font-size:13.5px;font-weight:600}
 </style>
 <section class="band" id="offers"><div class="wrap">
-  <h2>Four bills we can cut this month</h2>
+  <h2>Five bills we can cut this month</h2>
   <p class="mut">Pick a box. Open the details. Call or send us the bill and we do the shopping for you, free.</p>
   <div class="offers" id="offerGrid"></div>
-  <p class="small mut">Prices are starting rates from current provider promotions; availability depends on your address. Brand names are shown to identify providers we can quote.</p>
+  <p class="small mut">*Free system terms and eligibility apply; ask for details. Insurance discounts vary by insurer, state and policy. Prices are starting rates from current provider promotions; availability depends on your address. Brand names are shown to identify providers we can quote.</p>
 </div></section>
 
 <style>
@@ -166,6 +166,8 @@ details ul{padding-left:18px;margin:6px 0 10px}details li{margin:4px 0}
     <label class="btn ghost" for="pick">Choose a file</label><input id="pick" name="attachment2" type="file" accept="image/*,application/pdf">
     <ul id="files"></ul>
     <label class="chk"><input type="checkbox" name="call_me" value="yes"> Please call me too</label>
+    <label class="chk"><input type="checkbox" name="insurance_quote" value="yes"> Send me a cheaper home &amp; auto insurance quote</label>
+    <label class="chk"><input type="checkbox" name="free_security" value="yes"> I want the free security system</label>
     <button class="btn" type="submit" style="width:100%;margin-top:12px">Send my bills</button>
     <p class="small mut">We email your savings report. No spam, no pushy sales calls.</p>
   </form>
@@ -251,15 +253,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-bet
 const ic={sun:'<svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="7" fill="#ffc21a"/><g stroke="#ffc21a" stroke-width="2.5" stroke-linecap="round"><path d="M15 2v4M15 24v4M2 15h4M24 15h4M5.8 5.8l2.8 2.8M21.4 21.4l2.8 2.8M5.8 24.2l2.8-2.8M21.4 8.6l2.8-2.8"/></g></svg>',
 wifi:'<svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#1d6fd1" stroke-width="2.6" stroke-linecap="round"><path d="M3 11a17 17 0 0 1 24 0M7 15.5a11 11 0 0 1 16 0M11 20a5 5 0 0 1 8 0"/><circle cx="15" cy="24" r="1.8" fill="#1d6fd1"/></svg>',
 phone:'<svg width="30" height="30" viewBox="0 0 30 30"><rect x="9" y="3" width="12" height="24" rx="3" fill="none" stroke="#0a7a4b" stroke-width="2.6"/><circle cx="15" cy="22.5" r="1.5" fill="#0a7a4b"/></svg>',
+shield:'<svg width="30" height="30" viewBox="0 0 30 30"><path d="M15 3l10 4v7c0 7-4.5 11-10 13C9.5 25 5 21 5 14V7z" fill="#0a7a4b"/><path d="M10 15l3.5 3.5L20 12" stroke="#fff" stroke-width="2.6" fill="none"/></svg>',
 lock:'<svg width="30" height="30" viewBox="0 0 30 30"><rect x="6" y="13" width="18" height="13" rx="3" fill="#0d2b4c"/><path d="M10 13V9a5 5 0 0 1 10 0v4" fill="none" stroke="#0d2b4c" stroke-width="2.6"/></svg>'};
 const offers=[
  {i:'sun',t:'Solar + AI Node',p:'$0 down',s:'options available',d:'Solar and battery for your home, plus an AI compute node that can earn income to help cover your power bill, internet and more.',x:['Solar panels and home battery backup','AI node income can offset multiple monthly bills','Federal, state and utility rebates checked for you','Installed by top-rated partner installers'],b:['Powur','Axia']},
  {i:'wifi',t:'1 Gig Fiber Internet',p:'$50',s:'/mo',d:'Fast, symmetrical fiber where available, with the current sign-up perks.',x:['1 Gig speeds for the whole family','Some providers offer a 4-month no-contract trial','Sign-up perks like a $100 check or $100–$300 gift card','Call (833) FIBER-50'],b:['AT&T Fiber','Frontier','Google Fiber']},
  {i:'phone',t:'Cell Phone Plans',p:'$19.99',s:'/mo',d:'Unlimited data plans starting as low as $19.99 a month per line.',x:['Send your current bill: plan per line, phone model, IMEI','We check if your phone can move to a cheaper plan','Keep your number','Family plans with multiple lines'],b:['Verizon','AT&T','T-Mobile']},
- {i:'lock',t:'Home Security',p:'Free',s:'quote',d:'Smart cameras, doorbell and 24/7 monitoring, often bundled with other services.',x:['Smart doorbell, cameras and sensors','Professional 24/7 monitoring options','Possible home insurance discounts','Bundle with internet to save more'],b:['ADT','Vivint']}];
+ {i:'lock',t:'Universal Security: Free System',p:'$7.99',s:'/mo monitoring',d:'Get a free home security system*. Monitoring is virtually free: with home insurance discounts up to 18%, you can save more on your insurance than monitoring costs.',x:['Free system: smart doorbell, cameras and sensors*','24/7 professional monitoring as low as $7.99/mo','Home insurance discounts up to 18%','Bundle with internet to save even more'],b:['Universal Security']},
+ {i:'shield',t:'Cheaper Home & Auto Insurance',p:'Up to 18%',s:'off with security',d:'Get a quote on cheaper home and auto insurance today. A monitored security system can unlock discounts up to 18%.',x:['Free quote on home and auto insurance','Security system discounts up to 18%','Compare and switch with no hassle','Pairs with your free Universal Security system'],b:['Home','Auto']}];
 document.getElementById('offerGrid').innerHTML=offers.map(o=>`<article class="card"><div class="ico">${ic[o.i]}</div><h3>${o.t}</h3><p class="price">${o.p} <small>${o.s}</small></p><p class="mut">${o.d}</p><details><summary>Click here for details</summary><ul>${o.x.map(v=>`<li>${v}</li>`).join('')}</ul><div class="partner">${o.b.map(v=>`<span>${v}</span>`).join('')}</div><p><a class="btn" href="#upload" style="margin-top:12px">Get my quote</a></p></details></article>`).join('');
 const bundles=[
- {t:'Home Security Bundle',x:['Smart doorbell and cameras','24/7 monitoring options','Add internet to lower the total']},
+ {t:'Universal Security Bundle',x:['Free security system*','Monitoring as low as $7.99/mo','Insurance discounts up to 18% can more than cover monitoring','Free home and auto insurance quote']},
  {t:'Home Connectivity Bundle',x:['1 Gig fiber from $50/mo','Unlimited cell lines from $19.99/mo','Sign-up perks and gift cards where offered']},
  {t:'Solar + AI Compute Bundle',x:['Solar panels and battery','AI node that helps pay your bills','Government programs and heat pump rebates']}];
 document.getElementById('bundleGrid').innerHTML=bundles.map(b=>`<article class="bcard"><h3>${b.t}</h3><ul>${b.x.map(v=>`<li>${v}</li>`).join('')}</ul><a class="btn" href="#upload">See my savings</a></article>`).join('');
