@@ -54,11 +54,11 @@ h2{font-size:clamp(28px,4vw,42px);font-weight:800}h3{font-size:21px;font-weight:
 </style>
 <div class="promo"><div class="wrap">
   <span><b>Government-subsidized programs can help lower your bills.</b> <a href="#offers">See if you qualify</a></span>
-  <span><b>AI nodes paid the average home $777 in November 2026</b>, covering several utility bills.* <a href="#offers">How it works</a></span>
+  <span><b>AI nodes averaged $777 per participating home in November 2026.</b> Past average, not a guarantee.* <a href="#ainode">How it works</a></span>
 </div></div>
 <header class="top"><div class="wrap">
   <a class="logo" href="#top">Lower Bills <b>AI</b></a>
-  <nav><a href="#offers">Offers</a><a href="#bundles">Bundles</a><a href="#upload">Send your bills</a><a href="#freedom">Financial freedom</a><a href="#partners">Earn with us</a></nav>
+  <nav><a href="new-movers.html">Just moved?</a><a href="#offers">Offers</a><a href="#bundles">Bundles</a><a href="#ainode">AI node</a><a href="#upload">Upload a bill</a><a href="#freedom">Financial freedom</a><a href="#partners">Earn with us</a></nav>
   <a class="call" href="tel:+18333423750">(833) 342-3750</a>
 </div></header>
 
@@ -78,9 +78,12 @@ h2{font-size:clamp(28px,4vw,42px);font-weight:800}h3{font-size:21px;font-weight:
     <h1>Let us help your family enjoy more quality of life</h1>
     <p class="lead">Send us your bills. We find the lower price on your power, internet, cell phones and home security, and show you where the money you save can take you.</p>
     <div class="ctas">
-      <a class="btn" href="#upload">Attach your bills</a>
+      <a class="btn" href="#upload">Upload a bill: free savings report</a>
+      <a class="btn ghost" href="new-movers.html">Just moved?</a>
       <a class="btn ghost" href="#bundles">See the 3 bundles</a>
-      <a class="btn ghost" href="#freedom">How savings become freedom</a>
+    </div>
+    <p class="small" style="color:#dbe6f2;margin:0">🔒 Secure upload. We use your bill only to find you lower prices and never sell your information.</p>
+    <div style="display:none">
     </div>
     <ul class="chips"><li>1 Gig fiber $50/mo</li><li>Unlimited cell from $19.99/mo</li><li>Solar + battery</li><li>Free government programs</li><li>Free security system</li><li>Insurance discounts up to 18%</li></ul>
   </div>
@@ -109,6 +112,26 @@ h2{font-size:clamp(28px,4vw,42px);font-weight:800}h3{font-size:21px;font-weight:
     </g>
     <path d="M552 372 l-26 14" stroke="#7a4a2b" stroke-width="5" stroke-linecap="round"/>
   </svg>
+</div></section>
+
+<style>
+.movers{background:var(--sun);color:#0d2b4c}
+.movers .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
+.movers ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px}
+.movers li{background:#fff;color:#0d2b4c;border-radius:10px;padding:10px 12px;font-weight:600}
+.movers .btn{background:#0d2b4c;color:#fff}.movers .btn.ghost{background:transparent;color:#0d2b4c}
+@media(max-width:820px){.movers .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band movers" id="movers"><div class="wrap">
+  <div>
+    <h2>Just moved? Don't overpay for your household bills.</h2>
+    <p>New home, new bills. Before you sign up for anything, let us shop the lowest prices at your new address. It's free, and there's no salesperson unless you want one.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:16px">
+      <a class="btn" href="new-movers.html">Start my new-home savings</a>
+      <a class="btn ghost" href="tel:+18333423750">Call (833) 342-3750</a>
+    </div>
+  </div>
+  <ul><li>⚡ Electricity</li><li>🌐 Internet</li><li>📱 Cell phones</li><li>🔒 Home security</li><li>☀️ Solar &amp; AI node eligibility</li></ul>
 </div></section>
 
 <style>
@@ -150,6 +173,24 @@ details ul{padding-left:18px;margin:6px 0 10px}details li{margin:4px 0}
 .steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:32px;height:32px;border-radius:50%;background:var(--sun);color:#0d2b4c;font:800 16px Archivo;display:grid;place-items:center}
 @media(max-width:760px){.up{grid-template-columns:1fr}}
 </style>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:20px 0}
+.facts div{border:1px solid var(--line);border-radius:14px;padding:18px}
+.facts h3{font-size:18px}
+</style>
+<section class="band" id="ainode"><div class="wrap">
+  <h2>How AI node payments work</h2>
+  <p class="mut">Straight answers before you count on any number.</p>
+  <div class="facts">
+    <div><h3>What it is</h3><p>A small computer installed with your solar system. It earns money by renting out its computing power, and those payments can go toward your bills.</p></div>
+    <div><h3>What $777 means</h3><p>$777 was the <b>average</b> paid to participating homes in November 2026. It's a past average, not a promise. Some homes earned more, some less.</p></div>
+    <div><h3>Not guaranteed</h3><p>Payouts change month to month with demand for computing power. There is no fixed or guaranteed monthly payment.</p></div>
+    <div><h3>Who qualifies</h3><p>It's offered with solar, and not every home qualifies. Upload your power bill and we'll tell you if yours does.</p></div>
+  </div>
+  <a class="btn" href="#upload">Check if my home qualifies</a>
+</div></section>
+
 <section class="band" id="upload"><div class="wrap up">
   <div>
     <h2>Snap your bills. We do the rest.</h2>
@@ -159,6 +200,15 @@ details ul{padding-left:18px;margin:6px 0 10px}details li{margin:4px 0}
       <li><b>Get your savings report</b> by email. No salesperson. Call only if you want to.</li>
     </ol>
     <p>Prefer to talk? <a class="call" style="color:inherit;font-weight:700" href="tel:+18333423750">(833) 342-3750</a> · (833) FIBER-50</p>
+    <div class="panel" style="border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:16px">
+      <h3>🔒 How we protect your bills</h3>
+      <ul style="padding-left:18px;margin:6px 0 0">
+        <li>Your upload is sent over a secure, encrypted (HTTPS) connection and emailed to our team.</li>
+        <li>We use your bill only to find you lower prices. We never sell your information.</li>
+        <li>Feel free to cover your account number. We only need the provider, plan, price and usage.</li>
+        <li>Want it deleted? Email <a href="mailto:john@lowerbillsai.com">john@lowerbillsai.com</a> and we'll delete your bills and info.</li>
+      </ul>
+    </div>
   </div>
   <form class="drop" action="https://formsubmit.co/f6405ade1aa20ae1fb3203380dfea0b8" method="POST" enctype="multipart/form-data">
     <input type="hidden" name="_subject" value="New Lower Bills AI lead">
@@ -178,8 +228,8 @@ details ul{padding-left:18px;margin:6px 0 10px}details li{margin:4px 0}
     <label class="chk"><input type="checkbox" name="call_me" value="yes"> Please call me too</label>
     <label class="chk"><input type="checkbox" name="insurance_quote" value="yes"> Send me a cheaper home &amp; auto insurance quote</label>
     <label class="chk"><input type="checkbox" name="free_security" value="yes"> I want the free security system</label>
-    <button class="btn" type="submit" style="width:100%;margin-top:12px">Send my bills</button>
-    <p class="small mut">We email your savings report. No spam, no pushy sales calls.</p>
+    <button class="btn" type="submit" style="width:100%;margin-top:12px">Get my free savings report</button>
+    <p class="small mut">🔒 Secure upload. We never sell your information. No spam, no pushy sales calls.</p>
   </form>
   <style>
   .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;text-align:left;margin-bottom:10px}
@@ -338,7 +388,7 @@ const roS=new ResizeObserver(drawSp);roS.observe(sp);
  <div id="cb-q"></div>
 </div>
 <script>
-(()=>{const qa=[["What can you lower?","Power/solar, internet (1 Gig fiber from $50/mo), cell phones (unlimited from $19.99/mo per line), home security (free system, monitoring from $7.99/mo), and home & auto insurance."],["How do I start?","Snap a photo of your bills and send them in the 'Send your bills' form. We compare and email you the lower options. No salesperson unless you ask.","#upload"],["What is the AI node?","A small computer installed with solar that earns income by renting out computing power, which can help cover your bills. Results vary."],["Solar quote","Our solar site airco.solar has panels, Tesla Powerwall and a $25 gift card for homeowners who get a quote.","https://airco.solar/#quote"],["Earn with referrals","Join the partner program: $1,000 per solar/AI node referral, $200 per internet, $50 per phone line.","#partners"],["Talk to a person","Call or text (833) 342-3750, or email john@lowerbillsai.com.","tel:+18333423750"]];
+(()=>{const qa=[["What can you lower?","Power/solar, internet (1 Gig fiber from $50/mo), cell phones (unlimited from $19.99/mo per line), home security (free system, monitoring from $7.99/mo), and home & auto insurance."],["Just moved?","We shop electricity, internet, cell, security and solar at your new address, free.","new-movers.html"],["How do I start?","Snap a photo of your bills and send them in the 'Send your bills' form. We compare and email you the lower options. No salesperson unless you ask.","#upload"],["What is the AI node?","A small computer installed with solar that earns income by renting out computing power, which can help cover your bills. November 2026 averaged $777 per participating home, but payouts vary and aren't guaranteed.","#ainode"],["Solar quote","Our solar site airco.solar has panels, Tesla Powerwall and a $25 gift card for homeowners who get a quote.","https://airco.solar/#quote"],["Earn with referrals","Join the partner program: $1,000 per solar/AI node referral, $200 per internet, $50 per phone line.","#partners"],["Talk to a person","Call or text (833) 342-3750, or email john@lowerbillsai.com.","tel:+18333423750"]];
 const b=document.getElementById('cb-btn'),x=document.getElementById('cb-box'),log=document.getElementById('cb-log'),q=document.getElementById('cb-q');
 const tog=o=>{x.classList.toggle('open',o);b.setAttribute('aria-expanded',o)};
 b.onclick=()=>tog(!x.classList.contains('open'));document.getElementById('cb-x').onclick=()=>tog(false);
