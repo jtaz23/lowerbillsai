@@ -123,6 +123,7 @@ h2{font-size:clamp(28px,4vw,42px);font-weight:800}h3{font-size:21px;font-weight:
     <input type="hidden" name="_cc" value="jthimstreet@yahoo.com">
     <input type="hidden" name="_template" value="table">
     <input type="hidden" name="lead_type" value="New mover">
+    <input type="hidden" name="situation" id="situation" value="">
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
     <p><b>Your new-home savings report</b></p>
     <div class="fields">
@@ -164,6 +165,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-bet
   <div class="small"><p>Call <a href="tel:+18333423750">(833) 342-3750</a> · (833) FIBER-50<br>Email <a href="mailto:john@lowerbillsai.com">john@lowerbillsai.com</a></p></div>
 </div></footer>
 <script>
+{const q=new URLSearchParams(location.search);const z=q.get('zip'),s=q.get('status');if(z&&/^\d{5}$/.test(z)){const i=document.querySelector('input[name=new_zip]');if(i)i.value=z}if(s){const el=document.getElementById('situation');el.value=s==='soon'?'Moving soon':'Recently moved';if(s==='soon'){const h=document.querySelector('#form h2');if(h)h.textContent="Moving soon? Tell us where you're going. We do the rest."}}}
 {const fl=document.getElementById('files');const show=e=>{for(const f of e.target.files){const li=document.createElement('li');li.textContent='✓ '+f.name;fl.appendChild(li)}};document.getElementById('cam').addEventListener('change',show);document.getElementById('pick').addEventListener('change',show);}
 </script>
 </body>
