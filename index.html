@@ -153,6 +153,26 @@ function ok(n){
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))){err.textContent='Please enter a valid email.';return false;}}
  return true;}
 f.addEventListener('click',function(e){var t=e.target;if(t.dataset.next){var n=+t.dataset.next;if(ok(n))show(n);}if(t.dataset.back)show(+t.dataset.back);});
+function mirrorLead(payload,form){
+ try{
+  if(payload.test_mode||typeof payload.consent!=='boolean')return;
+  var lead={
+   name:payload.name,email:payload.email,phone:payload.phone,zip:payload.zip,
+   consent:payload.consent,tags:payload.tags.split(','),source:payload.source,
+   created_at:payload.consent_timestamp||new Date().toISOString(),
+   page_url:location.origin+location.pathname,
+   consent_text:payload.consent?payload.consent_text:null,
+   consent_timestamp:payload.consent_timestamp,
+   _honey:form.website.value
+  };
+  void fetch('https://ttznhbvhftkcbwoegqch.supabase.co/functions/v1/crm-intake',{
+   method:'POST',credentials:'omit',redirect:'error',keepalive:true,
+   headers:{'Content-Type':'application/json'},body:JSON.stringify(lead)
+  }).then(function(response){
+   if(!response.ok)console.warn('CRM mirror unavailable',response.status);
+  }).catch(function(){console.warn('CRM mirror unavailable')});
+ }catch(x){console.warn('CRM mirror unavailable')}
+}
 f.addEventListener('submit',function(e){e.preventDefault();
  if(f.website.value)return;
  if(!ok(3))return;
@@ -165,10 +185,13 @@ f.addEventListener('submit',function(e){e.preventDefault();
   consent_text:consent?document.getElementById('ctext').textContent:'',consent_timestamp:consent?new Date().toISOString():'',
   page_url:location.href,tags:['lowerbillsai','lba-funnel'].concat(bills.map(function(b){return 'lba-'+b})).join(',')};
  var b=document.getElementById('go');b.disabled=true;b.textContent='Sending…';
- var fd=new URLSearchParams();Object.keys(p).forEach(function(k){fd.append(k,String(p[k]))});
- fetch(HOOK,{method:'POST',mode:'no-cors',body:fd})
-  .catch(function(){}).then(function(){f.classList.add('hide');document.getElementById('thanks').classList.remove('hide');
-  try{window.scrollTo({top:document.getElementById('start').offsetTop-20,behavior:'smooth'})}catch(x){}});
+ try{
+  var fd=new URLSearchParams();Object.keys(p).forEach(function(k){fd.append(k,String(p[k]))});
+  fetch(HOOK,{method:'POST',mode:'no-cors',body:fd}).catch(function(){});
+ }catch(x){}
+ mirrorLead(p,f);
+ f.classList.add('hide');document.getElementById('thanks').classList.remove('hide');
+ try{window.scrollTo({top:document.getElementById('start').offsetTop-20,behavior:'smooth'})}catch(x){}
 });
 })();
 </script>
